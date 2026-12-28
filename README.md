@@ -6,7 +6,8 @@ Always working on interesting projects to keep me improving.
 
 Feel free to reach out:
 
-📧 mateoviteri13579@gmail.com  
+📧 mateoviteri13579@gmail.com
+
 🔗 linkedin.com/in/mateoviteri
 
 ### Some things I've worked on
