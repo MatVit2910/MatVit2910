@@ -1,6 +1,6 @@
 # Hi 🫂
 
-Software Engineer who likes videogames, music, traveling, tech, and learning stuff.
+I like videogames, music, traveling, tech, and learning stuff.
 
 Always working on interesting projects to keep me improving. 
 
