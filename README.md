@@ -1,4 +1,4 @@
-# Hi 🤝
+# Hi 🫂
 
 Software Engineer who likes videogames, music, traveling, tech, and learning stuff.
 
